@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-29",
+  "maintainer": "EngageIQ Compliance Engineering",
+  "hub_url": "https://engageiq.ai/tcpa-compliance-checklist/",
+  "specimen_bundle_url": "https://engageiq.ai/lead-guard/specimen/leadguard-specimen-bundle-v2.zip",
+  "offline_verifier_url": "https://leadguard.engageiq.ai/verify",
+  "cases": [
+    {
+      "name": "Clark v. Via Renewables, Inc.",
+      "docket": "3:24-cv-00568-JSC",
+      "court": "N.D. Cal.",
+      "date": "2025-10-21",
+      "vendor": "ActiveProspect TrustedForm",
+      "outcome": "Renewed class certification denied; individual TCPA claim survived",
+      "key_finding": "Visual replay described as 'a best guess in a visualization of data points' that can omit the register/submit click (Order at 3).",
+      "primary_pdf": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_24-cv-00568/pdf/USCOURTS-cand-3_24-cv-00568-0.pdf",
+      "analysis_url": "https://engageiq.ai/clark-v-via-renewables-trustedform/"
+    },
+    {
+      "name": "Davis v. Clear Health, LLC",
+      "docket": "1:24-cv-00187-PAB",
+      "court": "N.D. Ohio",
+      "date": "2024-09-04",
+      "vendor": "ActiveProspect TrustedForm",
+      "outcome": "Initial burden met; arbitration deferred to FAA Section 4 jury trial",
+      "key_finding": "Event Log showed 3-second visit, IP protocol mismatched host server, ZIP code wrong, and plaintiff denied phone ownership (Order at 5, 6, 14).",
+      "primary_pdf": "https://www.govinfo.gov/content/pkg/USCOURTS-ohnd-1_24-cv-00187/pdf/USCOURTS-ohnd-1_24-cv-00187-0.pdf",
+      "analysis_url": "https://engageiq.ai/davis-v-clear-health-trustedform/"
+    },
+    {
+      "name": "Gaker v. Citizens Disability, LLC",
+      "docket": "1:20-cv-11031-AK",
+      "court": "D. Mass.",
+      "date": "2023-02-06",
+      "vendor": "ActiveProspect TrustedForm",
+      "outcome": "Plaintiff won summary judgment ($3,500 across 7 DNC calls)",
+      "key_finding": "Uncontested TrustedForm report failed where small navy-blue consent text was buried on royal-blue box below CTA (pp. 2, 13-16); checkbox claim received 'no weight' (p. 15 n.2).",
+      "primary_pdf": "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_20-cv-11031/pdf/USCOURTS-mad-1_20-cv-11031-0.pdf",
+      "analysis_url": "https://engageiq.ai/gaker-v-citizens-disability-trustedform/"
+    },
+    {
+      "name": "Torres (f/k/a Hazel) v. Prudential Financial, Inc.",
+      "docket": "3:22-cv-07465-CRB",
+      "court": "N.D. Cal.",
+      "date": "2025-04-17",
+      "vendor": "ActiveProspect TrustedForm",
+      "outcome": "CIPA class certified (Nov. 2024); defendants won MSJ on 'while in transit' only while eavesdropper MSJ denied",
+      "key_finding": "100+ pre-submit requests (2024 at 2), cannot retroactively search certificates by lead data (2025 at 6), and employee 'superuser access' (p. 8).",
+      "primary_pdf": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-3_22-cv-07465/pdf/USCOURTS-cand-3_22-cv-07465-3.pdf",
+      "analysis_url": "https://engageiq.ai/torres-v-prudential-trustedform-cipa/"
+    },
+    {
+      "name": "Pinn v. ActiveProspect, Inc.",
+      "docket": "1:23-mc-00974-DII",
+      "court": "W.D. Tex.",
+      "date": "2023-11-03",
+      "vendor": "ActiveProspect TrustedForm",
+      "outcome": "ActiveProspect won Rule 45 motion blocking 590,000-cert demand after producing 2 declarations",
+      "key_finding": "Illustrates Rule 45 subpoena friction, 10 months of meet-and-confers, outside counsel retention, and upstream publisher consent walls (pp. 3-5).",
+      "primary_pdf": "https://www.govinfo.gov/content/pkg/USCOURTS-txwd-1_23-mc-00974/pdf/USCOURTS-txwd-1_23-mc-00974-0.pdf",
+      "analysis_url": "https://engageiq.ai/pinn-v-activeprospect-subpoena/"
+    },
+    {
+      "name": "Ward v. Liberty Mutual Insurance Co.",
+      "docket": "1:24-cv-10526-BEM",
+      "court": "D. Mass.",
+      "date": "2026-10-01",
+      "vendor": "Jornaya / TCPA Guardian",
+      "outcome": "20,254 PVR + 7,092 NDNC classes certified (June 2026); cross-MSJs denied (Oct. 2026)",
+      "key_finding": "Jornaya declared Visual Playback is 'not an actual visual recording' with zero site-change docs (June at 14 nn.23-24) and conceded it 'cannot detect bots' (Oct. at 10).",
+      "primary_pdf": "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_24-cv-10526/pdf/USCOURTS-mad-1_24-cv-10526-1.pdf",
+      "analysis_url": "https://engageiq.ai/ward-v-liberty-mutual-jornaya/"
+    },
+    {
+      "name": "Reidt v. Advanced Marketing & Processing, Inc. (Protect My Car)",
+      "docket": "3:23-cv-00234-jdp",
+      "court": "W.D. Wis.",
+      "date": "2024-10-07",
+      "vendor": "Jornaya",
+      "outcome": "Arbitration denied for FAA Section 4 jury trial; bankrupt aggregator DMS severed/stayed",
+      "key_finding": "Buyer VP lacked personal knowledge to lay FRE 803(6) foundation for Jornaya records (Dec. 2023 at 4); buyer left litigating solo after DMS bankruptcy (Oct. 2024 at 2).",
+      "primary_pdf": "https://www.govinfo.gov/content/pkg/USCOURTS-wiwd-3_23-cv-00234/pdf/USCOURTS-wiwd-3_23-cv-00234-0.pdf",
+      "analysis_url": "https://engageiq.ai/reidt-v-protect-my-car-jornaya/"
+    },
+    {
+      "name": "Mantha v. QuoteWizard.com, LLC",
+      "docket": "1:19-cv-12235-LTS",
+      "court": "D. Mass.",
+      "date": "2022-02-03",
+      "vendor": "Jornaya LeadiD",
+      "outcome": "Plaintiff won partial summary judgment on no consent; class later certified",
+      "key_finding": "Jornaya representative testified LeadiD was unconnected to website or plaintiff (Order at 21); contractual compliance warranties failed to defeat MSJ (R&R at 18).",
+      "primary_pdf": "https://www.govinfo.gov/content/pkg/USCOURTS-mad-1_19-cv-12235/pdf/USCOURTS-mad-1_19-cv-12235-5.pdf",
+      "analysis_url": "https://engageiq.ai/mantha-v-quotewizard-jornaya/"
+    },
+    {
+      "name": "Sapan v. Safeway, Inc.",
+      "docket": "4:24-cv-08804-JST",
+      "court": "N.D. Cal.",
+      "date": "2025-08-29",
+      "vendor": "Outcomes (f/k/a mscripts, LLC)",
+      "outcome": "Arbitration denied after vendor director declaration excluded as hearsay (SAC later dismissed Apr. 6, 2026 on 4-yr SOL)",
+      "key_finding": "Vendor product director's declaration excluded under FRE 803(6) for omitting contemporaneous creation and regular practice prongs (pp. 6-7).",
+      "primary_pdf": "https://www.govinfo.gov/content/pkg/USCOURTS-cand-4_24-cv-08804/pdf/USCOURTS-cand-4_24-cv-08804-0.pdf",
+      "analysis_url": "https://engageiq.ai/sapan-v-safeway-tcpa-hearsay/"
+    },
+    {
+      "name": "Mizel v. LendVia, LLC",
+      "docket": "8:25-cv-01034-KKM-AEP",
+      "court": "M.D. Fla.",
+      "date": "2026-02-17",
+      "vendor": "Verified Consent",
+      "outcome": "Recording admitted under FRE 803(6)/902(11) (p. 14), yet arbitration denied for FAA Section 4 trial",
+      "key_finding": "CTO conceded dynamic IP address was useless for user identity/location (p. 4); name mismatch forced trial.",
+      "primary_pdf": "https://ecf.flmd.uscourts.gov/cgi-bin/show_public_doc?2025-01034-31-8-cv",
+      "analysis_url": "https://engageiq.ai/mizel-v-lendvia-fre-902-11/"
+    }
+  ]
+}
